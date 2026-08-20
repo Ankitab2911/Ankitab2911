@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am Ankita Biradar, a Final Year Computer Engineering student <br>passionate about software development, web technologies and <br>problem-solving. I have experience building web applications using<br> the MERN stack (MongoDB, Express.js, React.js, and Node.js) and enjoy <br>creating user-friendly, real-world solutions. I am continuously improving<br> my skills through practice and exploring emerging technologies in <br>Artificial Intelligence and Machine Learning. I am a quick learner, <br>enthusiastic about taking on new challenges, and committed to<br> building impactful projects while growing as a software developer. 🚀<br>
+I am Ankita Biradar, a Computer Engineering Graduate(2026 Batch) <br>passionate about software development, web technologies and <br>problem-solving. I have experience building web applications using<br> the MERN stack (MongoDB, Express.js, React.js, and Node.js) and enjoy <br>creating user-friendly, real-world solutions. I am continuously improving<br> my skills through practice and exploring emerging technologies in <br>Artificial Intelligence and Machine Learning. I am a quick learner, <br>enthusiastic about taking on new challenges, and committed to<br> building impactful projects while growing as a software developer. 🚀<br>
 
 
 ## 🌐 Socials:
